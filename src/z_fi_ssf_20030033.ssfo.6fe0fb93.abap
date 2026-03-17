@@ -1,0 +1,29 @@
+*break MASTER.
+MOVE W_HKONT TO V_SAKNR.
+
+SELECT SINGLE TXT50
+FROM   SKAT
+INTO V_TXT50
+WHERE SAKNR = V_SAKNR.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

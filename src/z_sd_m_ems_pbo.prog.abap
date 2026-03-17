@@ -1,0 +1,23 @@
+*&---------------------------------------------------------------------*
+*&  Include           Z_SD_M_EMS_PBO
+*&---------------------------------------------------------------------*
+*&---------------------------------------------------------------------*
+*&      Module  STATUS_0100  OUTPUT
+*&---------------------------------------------------------------------*
+*       text
+*----------------------------------------------------------------------*
+MODULE status_0100 OUTPUT.
+  SET PF-STATUS 'ZMAIN'.
+  SET TITLEBAR 'ZEMST'.
+
+  IF g_application IS INITIAL.
+    CREATE OBJECT g_application.
+  ENDIF.
+
+  IF g_tree IS INITIAL.
+*    " The Tree Control has not been created yet.
+*    " Create a Tree Control and insert nodes into it.
+    PERFORM create_and_init_tree.
+  ENDIF.
+
+ ENDMODULE.                 " STATUS_0100  OUTPUT

@@ -1,0 +1,24 @@
+
+
+v_totprd1 = v_totprd1 + WA_FINAL-MFRQTY.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

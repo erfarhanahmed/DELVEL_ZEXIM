@@ -1,0 +1,120 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_FUGR" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <AREAT>function grp for zspell amount</AREAT>
+   <INCLUDES>
+    <SOBJ_NAME>SAPLZ_SPELL</SOBJ_NAME>
+   </INCLUDES>
+   <FUNCTIONS>
+    <item>
+     <FUNCNAME>ZMAIL_SEND</FUNCNAME>
+     <SHORT_TEXT>Mail Send</SHORT_TEXT>
+     <IMPORT>
+      <RSIMP>
+       <PARAMETER>EBELN</PARAMETER>
+       <DBFIELD>NAST-OBJKY</DBFIELD>
+      </RSIMP>
+     </IMPORT>
+     <DOCUMENTATION>
+      <RSFDO>
+       <PARAMETER>EBELN</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Object key</STEXT>
+      </RSFDO>
+     </DOCUMENTATION>
+    </item>
+    <item>
+     <FUNCNAME>ZSPELL_AMOUNT</FUNCNAME>
+     <SHORT_TEXT>Convert Numbers and figures in words</SHORT_TEXT>
+     <IMPORT>
+      <RSIMP>
+       <PARAMETER>AMOUNT</PARAMETER>
+       <DEFAULT>0</DEFAULT>
+       <REFERENCE>X</REFERENCE>
+      </RSIMP>
+     </IMPORT>
+     <EXPORT>
+      <RSEXP>
+       <PARAMETER>WORDS</PARAMETER>
+       <REFERENCE>X</REFERENCE>
+      </RSEXP>
+      <RSEXP>
+       <PARAMETER>WORT</PARAMETER>
+       <REFERENCE>X</REFERENCE>
+      </RSEXP>
+     </EXPORT>
+     <EXCEPTION>
+      <RSEXC>
+       <EXCEPTION>NOT_FOUND</EXCEPTION>
+      </RSEXC>
+      <RSEXC>
+       <EXCEPTION>TOO_LARGE</EXCEPTION>
+      </RSEXC>
+     </EXCEPTION>
+     <DOCUMENTATION>
+      <RSFDO>
+       <PARAMETER>AMOUNT</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Amount/number that is/are to be coverted</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>WORDS</PARAMETER>
+       <KIND>P</KIND>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>WORT</PARAMETER>
+       <KIND>P</KIND>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>NOT_FOUND</PARAMETER>
+       <KIND>X</KIND>
+       <STEXT>Argument was not found in T015Z</STEXT>
+      </RSFDO>
+      <RSFDO>
+       <PARAMETER>TOO_LARGE</PARAMETER>
+       <KIND>X</KIND>
+       <STEXT>Amount is too large for being converted</STEXT>
+      </RSFDO>
+     </DOCUMENTATION>
+    </item>
+    <item>
+     <FUNCNAME>Z_FM_PROCESS_RELEASE</FUNCNAME>
+     <SHORT_TEXT>Process Order Release</SHORT_TEXT>
+     <IMPORT>
+      <RSIMP>
+       <PARAMETER>I_AUFNR</PARAMETER>
+       <REFERENCE>X</REFERENCE>
+       <TYP>CAUFVD-AUFNR</TYP>
+      </RSIMP>
+     </IMPORT>
+     <DOCUMENTATION>
+      <RSFDO>
+       <PARAMETER>I_AUFNR</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Order Number</STEXT>
+      </RSFDO>
+     </DOCUMENTATION>
+    </item>
+    <item>
+     <FUNCNAME>Z_FM_PROCESS_RELEASE_GET</FUNCNAME>
+     <SHORT_TEXT>Process Order Release</SHORT_TEXT>
+     <EXPORT>
+      <RSEXP>
+       <PARAMETER>I_AUFNR</PARAMETER>
+       <REFERENCE>X</REFERENCE>
+       <TYP>CAUFVD-AUFNR</TYP>
+      </RSEXP>
+     </EXPORT>
+     <DOCUMENTATION>
+      <RSFDO>
+       <PARAMETER>I_AUFNR</PARAMETER>
+       <KIND>P</KIND>
+       <STEXT>Order Number</STEXT>
+      </RSFDO>
+     </DOCUMENTATION>
+    </item>
+   </FUNCTIONS>
+  </asx:values>
+ </asx:abap>
+</abapGit>

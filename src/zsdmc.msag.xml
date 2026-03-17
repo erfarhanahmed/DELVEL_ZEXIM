@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_MSAG" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <T100A>
+    <ARBGB>ZSDMC</ARBGB>
+    <MASTERLANG>E</MASTERLANG>
+    <STEXT>Message Class for ZSAFI</STEXT>
+   </T100A>
+   <T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZSDMC</ARBGB>
+     <MSGNR>002</MSGNR>
+     <TEXT>Document already Exist</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZSDMC</ARBGB>
+     <MSGNR>003</MSGNR>
+     <TEXT>Document does not Exist</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZSDMC</ARBGB>
+     <MSGNR>004</MSGNR>
+     <TEXT>Document Saved</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZSDMC</ARBGB>
+     <MSGNR>005</MSGNR>
+     <TEXT>Print For Billing Document No: &amp; is already taken</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZSDMC</ARBGB>
+     <MSGNR>006</MSGNR>
+     <TEXT>Print For Excise Document No: &amp; is already taken</TEXT>
+    </T100>
+   </T100>
+  </asx:values>
+ </asx:abap>
+</abapGit>

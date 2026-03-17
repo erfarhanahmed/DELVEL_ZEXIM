@@ -1,0 +1,14 @@
+PROCESS BEFORE OUTPUT.
+* MODULE STATUS_0200.
+*
+  LOOP AT   it_tab
+       INTO wa_tab
+       WITH CONTROL tabc_0200
+       CURSOR tabc_0200-current_line.
+  ENDLOOP.
+
+
+PROCESS AFTER INPUT.
+  LOOP AT it_tab.
+  ENDLOOP.
+* MODULE USER_COMMAND_0200.

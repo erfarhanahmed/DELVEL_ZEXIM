@@ -1,0 +1,464 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_MSAG" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <T100A>
+    <ARBGB>ZEMS</ARBGB>
+    <MASTERLANG>E</MASTERLANG>
+    <STEXT>Message class for EMS</STEXT>
+   </T100A>
+   <T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>000</MSGNR>
+     <TEXT>Licence &amp; already received</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>001</MSGNR>
+     <TEXT>Please Select Atleast One Plant!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>002</MSGNR>
+     <TEXT>Plant Not Selected!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>003</MSGNR>
+     <TEXT>Application Number &amp; Created!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>004</MSGNR>
+     <TEXT>&amp; Material Code Already Entered!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>005</MSGNR>
+     <TEXT>No Profile Maintained For &amp; Company Code!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>006</MSGNR>
+     <TEXT>&amp; Company Code does not Exist!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>007</MSGNR>
+     <TEXT>&amp; Application Number Does Not Exist, Please Enter a Valid One!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>008</MSGNR>
+     <TEXT>&amp; is Invalid Sion Number!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>009</MSGNR>
+     <TEXT>&amp; Application Updated successfully!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>010</MSGNR>
+     <TEXT>&amp; is Not a Valid Material!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>011</MSGNR>
+     <TEXT>File Number &amp; already Exists!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>012</MSGNR>
+     <TEXT>&amp; Is Not a Valid File Number!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>013</MSGNR>
+     <TEXT>&amp; License Received Successfully</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>014</MSGNR>
+     <TEXT>Please Maintain &amp; Material</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>015</MSGNR>
+     <TEXT>Material Group Not Maintained for &amp;</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>016</MSGNR>
+     <TEXT>Material Of This &amp; SION not Maintained</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>017</MSGNR>
+     <TEXT>Material group of Material for this SION  &amp; not Maintained</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>018</MSGNR>
+     <TEXT>&amp; Is Not a Valid Billing Document</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>019</MSGNR>
+     <TEXT>&amp; Is Not a Valid Export Billing Document</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>020</MSGNR>
+     <TEXT>Material of the Billing Document &amp; Not Maintained</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>021</MSGNR>
+     <TEXT>Material Group for the Material of the Billing Document Not Maintained</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>022</MSGNR>
+     <TEXT>Successfully Assigned Licenses to &amp; Billing Document</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>023</MSGNR>
+     <TEXT>Operation Terminated</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>024</MSGNR>
+     <TEXT>License Already Assigned to the Billing document &amp;</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>025</MSGNR>
+     <TEXT>No Licences Exists for the Material &amp;</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>026</MSGNR>
+     <TEXT>Not Allowed to Save Without Attaching to License!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>027</MSGNR>
+     <TEXT>Export Quantity More than License Quantity</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>028</MSGNR>
+     <TEXT>License Already Alloted to &amp; Application,So Changes Not Allowed!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>029</MSGNR>
+     <TEXT>License Number &amp; Already Received For the Application &amp;</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>030</MSGNR>
+     <TEXT>&amp; License Does Not Exists, Please Enter Valid One</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>031</MSGNR>
+     <TEXT>License Number &amp; Update Successfully</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>032</MSGNR>
+     <TEXT>&amp; Is Not a Valid Material Group</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>033</MSGNR>
+     <TEXT>&amp; Material Group Already Entered</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>034</MSGNR>
+     <TEXT>Material Code Not Entered For the Licence!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>036</MSGNR>
+     <TEXT>&amp;</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>037</MSGNR>
+     <TEXT>&amp; &amp;</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>038</MSGNR>
+     <TEXT>Revalidation Possible for 12 Months</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>039</MSGNR>
+     <TEXT>Revalidation Done sucessfully</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>040</MSGNR>
+     <TEXT>&amp; License Enhancement Application Created</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>041</MSGNR>
+     <TEXT>Enhancement is possible only once.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>042</MSGNR>
+     <TEXT>Select License Number</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>043</MSGNR>
+     <TEXT>Enter the License Number</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>044</MSGNR>
+     <TEXT>Revalidation Updated.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>045</MSGNR>
+     <TEXT>&amp; License Enhancement Information Modified</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>046</MSGNR>
+     <TEXT>&amp; Enhancement Received.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>047</MSGNR>
+     <TEXT>&amp; Enhancement Already Received.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>048</MSGNR>
+     <TEXT>Enhancement Already Received for &amp; &amp;. So Changes will not be allowed!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>049</MSGNR>
+     <TEXT>&amp; Enhance Receive Details Modified.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>050</MSGNR>
+     <TEXT>Material Group Doesn&apos;t Exist !</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>051</MSGNR>
+     <TEXT>License Number Doesn&apos;t exist !</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>052</MSGNR>
+     <TEXT>No data exists for above selection !</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>053</MSGNR>
+     <TEXT>FOB value Should not be greater than Invoice Amount !</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>054</MSGNR>
+     <TEXT>FOB value Received should not be greater than Total DEPB entitlement !</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>055</MSGNR>
+     <TEXT>DEPB Entitlement Received should not be greater than DEPB Claimed !</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>056</MSGNR>
+     <TEXT>&amp; License Sold</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>057</MSGNR>
+     <TEXT>DEPB Sold amount should not be Greater than DEPB Entitlement Received !</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>058</MSGNR>
+     <TEXT>Amount Realized should not be Greater than DEPB Sale Amount !</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>059</MSGNR>
+     <TEXT>&amp; License Sales Details Updated.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>060</MSGNR>
+     <TEXT>License Already Utilized for &amp; &amp; Amount</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>061</MSGNR>
+     <TEXT>Port Number &amp; Does not Exist !</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>062</MSGNR>
+     <TEXT>&amp; EPCG License Received.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>063</MSGNR>
+     <TEXT>&amp; EPCG License Already Received</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>064</MSGNR>
+     <TEXT>&amp; EPCG License Details Updated</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>065</MSGNR>
+     <TEXT>Error Occured During Updation</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>066</MSGNR>
+     <TEXT>&amp; EPCG Application Number Does not Exist</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>067</MSGNR>
+     <TEXT>Please Check Let Export Date ( Not Matched with DEPB Master to get Rate)</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>068</MSGNR>
+     <TEXT>DEPB Lic.No &amp;  Created</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>069</MSGNR>
+     <TEXT>EPCG Lic.No &amp;  Created</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>070</MSGNR>
+     <TEXT>Home Bill of Entry &amp;  Created and Benifit type attached</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>071</MSGNR>
+     <TEXT>License Receipt Date should not be before the File Date</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>072</MSGNR>
+     <TEXT>&amp; Bond Details Created.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>073</MSGNR>
+     <TEXT>&amp; Is not a valid Bond Number.</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>074</MSGNR>
+     <TEXT>&amp; Bond Details Updated</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMS</ARBGB>
+     <MSGNR>075</MSGNR>
+     <TEXT>EPCG Lic.No &amp;  Received</TEXT>
+    </T100>
+   </T100>
+  </asx:values>
+ </asx:abap>
+</abapGit>

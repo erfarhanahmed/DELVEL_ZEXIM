@@ -1,0 +1,205 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_MSAG" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <T100A>
+    <ARBGB>ZFIMC</ARBGB>
+    <MASTERLANG>E</MASTERLANG>
+   </T100A>
+   <T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFIMC</ARBGB>
+     <MSGNR>001</MSGNR>
+     <TEXT>Invalid Billing doc type</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFIMC</ARBGB>
+     <MSGNR>002</MSGNR>
+     <TEXT>Invalid plant</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFIMC</ARBGB>
+     <MSGNR>003</MSGNR>
+     <TEXT>Invalid material</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFIMC</ARBGB>
+     <MSGNR>004</MSGNR>
+     <TEXT>Invalid customer</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFIMC</ARBGB>
+     <MSGNR>005</MSGNR>
+     <TEXT>Invalid region</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFIMC</ARBGB>
+     <MSGNR>006</MSGNR>
+     <TEXT>No data found</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFIMC</ARBGB>
+     <MSGNR>007</MSGNR>
+     <TEXT>Please Execute Using Transaction Code!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFIMC</ARBGB>
+     <MSGNR>008</MSGNR>
+     <TEXT>Not a Relevant Credit or Debit Document!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFIMC</ARBGB>
+     <MSGNR>009</MSGNR>
+     <TEXT>Document Not in The Fiscal Year!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFIMC</ARBGB>
+     <MSGNR>010</MSGNR>
+     <TEXT>Please Enter a Valid Company Code!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFIMC</ARBGB>
+     <MSGNR>011</MSGNR>
+     <TEXT>Please Enter a Valid Document Number!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFIMC</ARBGB>
+     <MSGNR>012</MSGNR>
+     <TEXT>Please Execute Using Transaction Code!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFIMC</ARBGB>
+     <MSGNR>013</MSGNR>
+     <TEXT>Select Billing Operative Indicator For Root WBS Element</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFIMC</ARBGB>
+     <MSGNR>030</MSGNR>
+     <TEXT>Run through Transaction Code ZFCBK</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFIMC</ARBGB>
+     <MSGNR>031</MSGNR>
+     <TEXT>Invalid Company Code</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFIMC</ARBGB>
+     <MSGNR>032</MSGNR>
+     <TEXT>Invalid G/L account No</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFIMC</ARBGB>
+     <MSGNR>033</MSGNR>
+     <TEXT>No Data Found</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFIMC</ARBGB>
+     <MSGNR>034</MSGNR>
+     <TEXT>Starting posting date must be fall into entered Fiscal year</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFIMC</ARBGB>
+     <MSGNR>035</MSGNR>
+     <TEXT>Posting dates Fiscal years are not in the same fiscal year</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFIMC</ARBGB>
+     <MSGNR>036</MSGNR>
+     <TEXT>Run through Transaction Code ZFBBK</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFIMC</ARBGB>
+     <MSGNR>037</MSGNR>
+     <TEXT>Run through Transaction Code ZFVBC</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFIMC</ARBGB>
+     <MSGNR>038</MSGNR>
+     <TEXT>Invalid Vendor !</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFIMC</ARBGB>
+     <MSGNR>041</MSGNR>
+     <TEXT>No data is selected</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFIMC</ARBGB>
+     <MSGNR>042</MSGNR>
+     <TEXT>No customer exists !</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFIMC</ARBGB>
+     <MSGNR>043</MSGNR>
+     <TEXT>Error in finding fiscal period</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFIMC</ARBGB>
+     <MSGNR>044</MSGNR>
+     <TEXT>Run through Transaction Code ZFCAA</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFIMC</ARBGB>
+     <MSGNR>045</MSGNR>
+     <TEXT>Run through Transaction Code ZFVAA</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFIMC</ARBGB>
+     <MSGNR>050</MSGNR>
+     <TEXT>Run through transaction code zfvaaa</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFIMC</ARBGB>
+     <MSGNR>051</MSGNR>
+     <TEXT>Run through transaction code ZFCAA</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFIMC</ARBGB>
+     <MSGNR>052</MSGNR>
+     <TEXT>Invalid Customer no</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFIMC</ARBGB>
+     <MSGNR>053</MSGNR>
+     <TEXT>Enter Correct Bank Main Account G/L</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZFIMC</ARBGB>
+     <MSGNR>054</MSGNR>
+     <TEXT>Run through transaction code ZFCAN</TEXT>
+    </T100>
+   </T100>
+  </asx:values>
+ </asx:abap>
+</abapGit>

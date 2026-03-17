@@ -1,0 +1,34 @@
+
+PROCESS BEFORE OUTPUT.
+*&SPWIZARD: PBO FLOW LOGIC FOR TABLECONTROL 'TABC_0101'
+  MODULE tabc_0101_change_tc_attr.
+*&SPWIZARD: MODULE TABC_0101_CHANGE_COL_ATTR.
+  LOOP AT   it_tab1
+       INTO wa_tab1
+       WITH CONTROL tabc_0101
+       CURSOR tabc_0101-current_line.
+    MODULE tabc_0101_get_lines.
+*&SPWIZARD:   MODULE TABC_0101_CHANGE_FIELD_ATTR
+  ENDLOOP.
+
+* MODULE STATUS_0101.
+PROCESS AFTER INPUT.
+*&SPWIZARD: PAI FLOW LOGIC FOR TABLECONTROL 'TABC_0101'
+  LOOP AT it_tab1.
+    CHAIN.
+      FIELD wa_tab1-artnr.
+      FIELD wa_tab1-land1.
+      FIELD wa_tab1-meins.
+      FIELD wa_tab1-absmg.
+      FIELD wa_tab1-kg_rate.
+      FIELD wa_tab1-value.
+      FIELD wa_tab1-dbk_meis.
+      FIELD wa_tab1-amount.
+    ENDCHAIN.
+  ENDLOOP.
+
+  MODULE tabc_0101_user_command.
+*&SPWIZARD: MODULE TABC_0101_CHANGE_TC_ATTR.
+*&SPWIZARD: MODULE TABC_0101_CHANGE_COL_ATTR.
+
+* MODULE USER_COMMAND_0101.

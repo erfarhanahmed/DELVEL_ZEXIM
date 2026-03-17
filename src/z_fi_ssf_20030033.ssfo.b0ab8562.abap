@@ -1,0 +1,34 @@
+
+.
+
+SELECT SINGLE NAME1
+FROM T001W
+INTO V_PLANT
+WHERE WERKS = V_PRCTR.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

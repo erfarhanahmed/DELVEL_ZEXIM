@@ -1,0 +1,24 @@
+v_totalqty = v_totalqty + w_item-fkimg.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_SOBJ" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <SWOTDV>
+    <SWOTDV>
+     <OBJTYPE>ZMKPF</OBJTYPE>
+     <VERB>GET_MAIL_DETAILS</VERB>
+     <VERBTYPE>M</VERBTYPE>
+     <CREA_REL>731</CREA_REL>
+     <EDITORDER>0001</EDITORDER>
+     <EDITELEM>Get_Mail_details</EDITELEM>
+     <REFTYPE>D</REFTYPE>
+     <ELEMTYPE>E</ELEMTYPE>
+     <SYNCHRON>X</SYNCHRON>
+     <MODELONLY>R</MODELONLY>
+    </SWOTDV>
+   </SWOTDV>
+   <SWOTTV>
+    <SWOTTV>
+     <OBJTYPE>ZMKPF</OBJTYPE>
+     <LANGUAGE>E</LANGUAGE>
+     <VERB>GET_MAIL_DETAILS</VERB>
+     <DESCRIPT>Get_Mail_details</DESCRIPT>
+     <SHORTTEXT>Get_Mail_details</SHORTTEXT>
+    </SWOTTV>
+   </SWOTTV>
+   <TOJTB>
+    <TOJTB>
+     <NAME>ZMKPF</NAME>
+     <ACTIVE>X</ACTIVE>
+     <ACTIVELANG>E</ACTIVELANG>
+     <PARENT>MKPF</PARENT>
+     <PROGNAME>ZMKPF</PROGNAME>
+     <EDITELEM>ZMKPF</EDITELEM>
+     <EPRIMETHOD>Display</EPRIMETHOD>
+     <APPLIC>M</APPLIC>
+     <CREA_REL>731</CREA_REL>
+     <CHAN_REL>731</CHAN_REL>
+     <VERSION>731</VERSION>
+     <OBJTYPECLS>01</OBJTYPECLS>
+     <KEYLENGTH>14</KEYLENGTH>
+     <MODELONLY>R</MODELONLY>
+     <REL_REL>731</REL_REL>
+    </TOJTB>
+   </TOJTB>
+   <TOJTT>
+    <TOJTT>
+     <NAME>ZMKPF</NAME>
+     <LANGUAGE>E</LANGUAGE>
+     <NTEXT>ZMKPF</NTEXT>
+     <STEXT>ZMKPF</STEXT>
+    </TOJTT>
+   </TOJTT>
+  </asx:values>
+ </asx:abap>
+</abapGit>

@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_TABL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD02V>
+    <TABNAME>ZDFRC_CR1</TABNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <TABCLASS>INTTAB</TABCLASS>
+    <DDTEXT>Item Data to carry to DFRC Application Create Smartform</DDTEXT>
+   </DD02V>
+   <DD03P_TABLE>
+    <DD03P>
+     <FIELDNAME>MAKTX</FIELDNAME>
+     <ROLLNAME>ZMAKTX</ROLLNAME>
+     <ADMINFIELD>0</ADMINFIELD>
+     <COMPTYPE>E</COMPTYPE>
+    </DD03P>
+    <DD03P>
+     <FIELDNAME>FKIMG</FIELDNAME>
+     <ROLLNAME>FKIMG</ROLLNAME>
+     <ADMINFIELD>0</ADMINFIELD>
+     <REFTABLE>VBAP</REFTABLE>
+     <REFFIELD>VRKME</REFFIELD>
+     <COMPTYPE>E</COMPTYPE>
+    </DD03P>
+    <DD03P>
+     <FIELDNAME>ZMEINS</FIELDNAME>
+     <ROLLNAME>MEINS</ROLLNAME>
+     <ADMINFIELD>0</ADMINFIELD>
+     <COMPTYPE>E</COMPTYPE>
+    </DD03P>
+    <DD03P>
+     <FIELDNAME>ZCPID</FIELDNAME>
+     <ROLLNAME>ZCPID</ROLLNAME>
+     <ADMINFIELD>0</ADMINFIELD>
+     <ACTFLAG>I</ACTFLAG>
+     <COMPTYPE>E</COMPTYPE>
+    </DD03P>
+   </DD03P_TABLE>
+  </asx:values>
+ </asx:abap>
+</abapGit>

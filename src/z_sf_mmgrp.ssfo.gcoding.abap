@@ -1,0 +1,25 @@
+DESCRIBE TABLE IT_FINAL1 LINES REM_LENGTH.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

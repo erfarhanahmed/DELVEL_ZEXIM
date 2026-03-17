@@ -1,0 +1,24 @@
+CONCATENATE t_zadvmuth-vbeln 'D' INTO v_di.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

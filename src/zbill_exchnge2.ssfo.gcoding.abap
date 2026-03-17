@@ -1,0 +1,26 @@
+
+DESCRIBE TABLE I_BILL LINES V_LINES.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

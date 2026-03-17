@@ -1,0 +1,7 @@
+
+PROCESS BEFORE OUTPUT.
+  MODULE status_3004.
+*
+PROCESS AFTER INPUT.
+  FIELD zimtab-zcvdcash MODULE cash_chk ON REQUEST.
+  MODULE user_command_3004.

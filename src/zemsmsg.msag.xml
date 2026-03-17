@@ -1,0 +1,248 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_MSAG" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <T100A>
+    <ARBGB>ZEMSMSG</ARBGB>
+    <MASTERLANG>E</MASTERLANG>
+    <STEXT>Message class for export management system</STEXT>
+   </T100A>
+   <T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>001</MSGNR>
+     <TEXT>Please Enter a Valid Material!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>002</MSGNR>
+     <TEXT>Material Already entered  Please enter another Material!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>003</MSGNR>
+     <TEXT>Please Enter Imported Materials!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>004</MSGNR>
+     <TEXT>Please Enter Valid File Number!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>005</MSGNR>
+     <TEXT>Please Enter A Valid Licence Number!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>006</MSGNR>
+     <TEXT>Licence Created!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>007</MSGNR>
+     <TEXT>Licence updated successfully!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>008</MSGNR>
+     <TEXT>Record Not Updated!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>009</MSGNR>
+     <TEXT>Licence Number Already Exists!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>010</MSGNR>
+     <TEXT>Application already exists!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>011</MSGNR>
+     <TEXT>Record Saved!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>012</MSGNR>
+     <TEXT>Invalid Date Range!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>013</MSGNR>
+     <TEXT>Record already exists!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>014</MSGNR>
+     <TEXT>Record updated!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>015</MSGNR>
+     <TEXT>Please Enter a Valid Export Invoice!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>016</MSGNR>
+     <TEXT>Please Enter a Valid Item!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>017</MSGNR>
+     <TEXT>Invoice already used for DEPB Licence!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>018</MSGNR>
+     <TEXT>Invoice already entered!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>019</MSGNR>
+     <TEXT>Document is not a relavant DEPB Licence type!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>020</MSGNR>
+     <TEXT>This is a Cancelled Invoice!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>021</MSGNR>
+     <TEXT>No accounting document!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>022</MSGNR>
+     <TEXT>This document does not correspond to the port entered!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>023</MSGNR>
+     <TEXT>Please Enter Invoice Details!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>024</MSGNR>
+     <TEXT>Please Maintain Shipping Number!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>025</MSGNR>
+     <TEXT>Please Maintain Airway Billing Number!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>026</MSGNR>
+     <TEXT>Please Maintain Bank Reference Number</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>027</MSGNR>
+     <TEXT>Licence Deleted!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>028</MSGNR>
+     <TEXT>SION Number &amp; Already Exists,Please Enter Another One!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>029</MSGNR>
+     <TEXT>Item Number &amp; Already Entered, Please Enter Another Item!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>030</MSGNR>
+     <TEXT>Please Enter Valid Company Code!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>031</MSGNR>
+     <TEXT>Please Enter Line Items Details!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>032</MSGNR>
+     <TEXT>&amp; is not a Valid Material for Advance Licence &amp;</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>033</MSGNR>
+     <TEXT>Quanity is More than the Advance Licence Quantity!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>034</MSGNR>
+     <TEXT>Export Obligation Quantity for Licence &amp; Completed!</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>035</MSGNR>
+     <TEXT>&amp; is Not a Valid Invoice For This Advance Licence</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>036</MSGNR>
+     <TEXT>&amp; File Number Does Not Correspond to Company Code &amp;</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>037</MSGNR>
+     <TEXT>&amp; Material is not in Import Material List for the Licence</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>038</MSGNR>
+     <TEXT>Imports Allowed Only After Receiving The Licence Number</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZEMSMSG</ARBGB>
+     <MSGNR>039</MSGNR>
+     <TEXT>Enter Import Materials</TEXT>
+    </T100>
+   </T100>
+  </asx:values>
+ </asx:abap>
+</abapGit>

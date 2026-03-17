@@ -1,0 +1,110 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_MSAG" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <T100A>
+    <ARBGB>ZMSG</ARBGB>
+    <MASTERLANG>E</MASTERLANG>
+    <STEXT>Message Class</STEXT>
+   </T100A>
+   <T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMSG</ARBGB>
+     <MSGNR>000</MSGNR>
+     <TEXT>Confirmation is Not Possible with out Goods Issue</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMSG</ARBGB>
+     <MSGNR>001</MSGNR>
+     <TEXT>Usage decision could not be carried out without Result Recording</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMSG</ARBGB>
+     <MSGNR>002</MSGNR>
+     <TEXT>Posting date must be equal to PO document date or above</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMSG</ARBGB>
+     <MSGNR>003</MSGNR>
+     <TEXT>Posting dt must not be less than to GR &amp; dt of PO &amp;</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMSG</ARBGB>
+     <MSGNR>004</MSGNR>
+     <TEXT>PO dt must not be less than to PR No &amp; of &amp; Dt</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMSG</ARBGB>
+     <MSGNR>005</MSGNR>
+     <TEXT>Entered &amp; Storage Location is not vaild</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMSG</ARBGB>
+     <MSGNR>006</MSGNR>
+     <TEXT>Please Enter the PR No</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMSG</ARBGB>
+     <MSGNR>007</MSGNR>
+     <TEXT>Packing Qty is not matching with Quantity of Total Items</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMSG</ARBGB>
+     <MSGNR>008</MSGNR>
+     <TEXT>&amp; &amp; &amp; &amp;</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMSG</ARBGB>
+     <MSGNR>009</MSGNR>
+     <TEXT>Posting date must be equal to Inbound creation date or above</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMSG</ARBGB>
+     <MSGNR>010</MSGNR>
+     <TEXT>Value isn&apos;t of type Accepted/Rejected Label.Please choose valid Label Typ</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMSG</ARBGB>
+     <MSGNR>011</MSGNR>
+     <TEXT>Value isn&apos;t of type Under Test Label.Please choose valid Label Type</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMSG</ARBGB>
+     <MSGNR>037</MSGNR>
+     <TEXT>Materail Reservation with movement type 261 should be entered</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMSG</ARBGB>
+     <MSGNR>038</MSGNR>
+     <TEXT>No Data Available for Selection</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMSG</ARBGB>
+     <MSGNR>039</MSGNR>
+     <TEXT>311 Mvt Reservation Number has already been created for &amp;</TEXT>
+    </T100>
+    <T100>
+     <SPRSL>E</SPRSL>
+     <ARBGB>ZMSG</ARBGB>
+     <MSGNR>040</MSGNR>
+     <TEXT>Maintain storage location &amp; for Material Number &amp;</TEXT>
+    </T100>
+   </T100>
+  </asx:values>
+ </asx:abap>
+</abapGit>

@@ -1,0 +1,27 @@
+
+
+LV_CLOSE1 =  LV_OPEN + V_QTY - V_FKIMG.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

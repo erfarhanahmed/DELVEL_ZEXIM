@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>ZDBKCPWOC</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <HEADLEN>32</HEADLEN>
+    <SCRLEN2>19</SCRLEN2>
+    <SCRLEN3>32</SCRLEN3>
+    <DDTEXT>Drawback Cap Per UOM(W/o Cenvat)</DDTEXT>
+    <REPTEXT>Drawback Cap Per UOM(W/o Cenvat)</REPTEXT>
+    <SCRTEXT_M>DBK Cap(w/o Cenvat)</SCRTEXT_M>
+    <SCRTEXT_L>Drawback Cap Per UOM(W/o Cenvat)</SCRTEXT_L>
+    <ACTFLAG>I</ACTFLAG>
+    <DTELMASTER>E</DTELMASTER>
+    <RESERVEDTE>JB</RESERVEDTE>
+    <DATATYPE>CURR</DATATYPE>
+    <LENG>000013</LENG>
+    <DECIMALS>000002</DECIMALS>
+    <OUTPUTLEN>000017</OUTPUTLEN>
+   </DD04V>
+  </asx:values>
+ </asx:abap>
+</abapGit>
